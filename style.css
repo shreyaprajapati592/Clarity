@@ -1,0 +1,1306 @@
+@font-face {
+    font-family: 'HeliosExt';
+    src: url('./fonts/HeliosExt-Bold.woff2') format('woff2'),
+        url('./fonts/HeliosExt-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'HeliosExt';
+    src: url('./fonts/HeliosExt.woff2') format('woff2'),
+        url('./fonts/HeliosExt.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'HeliosExt';
+    src: url('./fonts/HeliosExt.woff2') format('woff2'),
+        url('./fonts/HeliosExt.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'HeliosExt';
+    src: url('./fonts/HeliosExt-Bold.woff2') format('woff2'),
+        url('./fonts/HeliosExt-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'HeliosExt';
+    src: url('./fonts/HeliosExt-Bold-Italic.woff2') format('woff2'),
+        url('./fonts/HeliosExt-Bold-Italic.woff') format('woff');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'HeliosExt';
+    src: url('./fonts/HeliosExt-Italic.woff2') format('woff2'),
+        url('./fonts/HeliosExt-Italic.woff') format('woff');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'HeliosExt';
+    src: url('./fonts/HeliosExt-Bold-Italic.woff2') format('woff2'),
+        url('./fonts/HeliosExt-Bold-Italic.woff') format('woff');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'HeliosExt';
+    src: url('./fonts/HeliosExt-Italic.woff2') format('woff2'),
+        url('./fonts/HeliosExt-Italic.woff') format('woff');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('./fonts/Poppins-BlackItalic.woff2') format('woff2'),
+        url('./fonts/Poppins-BlackItalic.woff') format('woff');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('./fonts/Poppins-Bold.woff2') format('woff2'),
+        url('./fonts/Poppins-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('./fonts/Poppins-Black.woff2') format('woff2'),
+        url('./fonts/Poppins-Black.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('./fonts/Poppins-ExtraBoldItalic.woff2') format('woff2'),
+        url('./fonts/Poppins-ExtraBoldItalic.woff') format('woff');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('./fonts/Poppins-ExtraBold.woff2') format('woff2'),
+        url('./fonts/Poppins-ExtraBold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('./fonts/Poppins-BoldItalic.woff2') format('woff2'),
+        url('./fonts/Poppins-BoldItalic.woff') format('woff');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('./fonts/Poppins-Italic.woff2') format('woff2'),
+        url('./fonts/Poppins-Italic.woff') format('woff');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('./fonts/Poppins-Light.woff2') format('woff2'),
+        url('./fonts/Poppins-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('./fonts/Poppins-Medium.woff2') format('woff2'),
+        url('./fonts/Poppins-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('./fonts/Poppins-ExtraLight.woff2') format('woff2'),
+        url('./fonts/Poppins-ExtraLight.woff') format('woff');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('./fonts/Poppins-MediumItalic.woff2') format('woff2'),
+        url('./fonts/Poppins-MediumItalic.woff') format('woff');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('./fonts/Poppins-ExtraLightItalic.woff2') format('woff2'),
+        url('./fonts/Poppins-ExtraLightItalic.woff') format('woff');
+    font-weight: 200;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('./fonts/Poppins-LightItalic.woff2') format('woff2'),
+        url('./fonts/Poppins-LightItalic.woff') format('woff');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('./fonts/Poppins-Regular.woff2') format('woff2'),
+        url('./fonts/Poppins-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('./fonts/Poppins-SemiBold.woff2') format('woff2'),
+        url('./fonts/Poppins-SemiBold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('./fonts/Poppins-ThinItalic.woff2') format('woff2'),
+        url('./fonts/Poppins-ThinItalic.woff') format('woff');
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('./fonts/Poppins-Thin.woff2') format('woff2'),
+        url('./fonts/Poppins-Thin.woff') format('woff');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('./fonts/Poppins-SemiBoldItalic.woff2') format('woff2'),
+        url('./fonts/Poppins-SemiBoldItalic.woff') format('woff');
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins';
+    background: rgba(240, 238, 234, 1);
+    color: var(--black);
+    overflow-x: hidden;
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 30px;
+}
+
+:root {
+    --black: rgba(15, 15, 14, 1);
+    --white: rgba(255, 255, 255, 1);
+    --brown: rgba(37, 23, 19, 1);
+    --white-linear: linear-gradient(270deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.03) 100%);
+    --light-brown-gradient: linear-gradient(180deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0) 30.21%, rgba(0, 0, 0, 0) 71.2%, rgba(0, 0, 0, 0.4) 100%);
+    --light-brown: rgba(150, 134, 115, 1);
+    --black-gradient: linear-gradient(180deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0) 28.58%, rgba(0, 0, 0, 0) 59.85%, rgba(0, 0, 0, 0.4) 100%);
+    --light-gray: rgba(211, 206, 195, 1);
+}
+
+img {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    display: block;
+    -webkit-user-select: none;
+    user-select: none;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1920px;
+    width: 100%;
+    margin: 0px auto;
+    padding: 0px 50px;
+}
+
+a {
+    cursor: pointer;
+    text-decoration: none;
+}
+
+li {
+    list-style: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'HeliosExt';
+    font-weight: 400;
+}
+
+h1,
+.title-h1 {
+    font-size: 140px;
+    line-height: 168px;
+    text-align: center;
+}
+
+h2,
+.title-h2 {
+    font-size: 60px;
+    line-height: 72px;
+}
+
+h3,
+.title-h3 {
+    font-size: 40px;
+    line-height: 49px;
+    font-weight: 700;
+}
+
+h4,
+.title-h4 {
+    font-size: 30px;
+    line-height: 36px;
+}
+
+h5,
+.title-h5 {
+    font-size: 24px;
+    line-height: 36px;
+    font-weight: 300;
+}
+
+.small-h5 {
+    font-size: 20px;
+    line-height: 30px;
+}
+
+p {
+    font-family: 'Poppins';
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: 300;
+}
+
+.bg-black {
+    background: var(--black);
+    color: var(--white);
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: max-content;
+    font-family: 'HeliosExt';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    text-align: center;
+    padding: 14px 29px;
+    border: 1px solid var(--brown);
+    background-color: var(--brown);
+    color: var(--white);
+    border-radius: 1000px;
+    transition: all 0.4s ease;
+}
+
+.img-cover {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.pad-both-one-fifty {
+    padding: 150px 0px;
+}
+
+/* header-section */
+.header-section {
+    position: absolute;
+    top: 20px;
+    left: 0;
+    right: 0;
+    background: rgba(240, 238, 234, 1);
+    z-index: 99;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 126px;
+}
+
+.navbar-link ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    flex: 1;
+    flex-wrap: wrap;
+}
+
+.navbar-right {
+    display: flex;
+    justify-content: space-between;
+    gap: 135px;
+    width: 54.121%;
+}
+
+.navbar-link {
+    display: flex;
+    flex: 1;
+}
+
+.navbar-link ul li a {
+    position: relative;
+    font-family: 'HeliosExt';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    color: var(--black);
+}
+
+.navbar-link ul li a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0%;
+    height: 1px;
+    background-color: var(--black);
+    transition: all 0.4s ease;
+}
+
+.navbar-link ul li a:hover {
+    color: var(--black);
+}
+
+.navbar-link ul li a:hover::after {
+    width: 100%;
+}
+
+.header-logo {
+    width: max-content;
+    display: flex;
+}
+
+.header-icon {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.search-icon input,
+button.search_toggle {
+    padding: 17px 24px;
+    border: 1px solid rgba(15, 15, 14, 0.3);
+    border-radius: 1000px;
+    background: transparent;
+    outline: none;
+    font-family: 'HeliosExt';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.search-icon input:not(:placeholder-shown) {
+    border-color: var(--black);
+}
+
+.search-icon input[type="search"]::-webkit-search-cancel-button {
+    appearance: none;
+    cursor: pointer;
+}
+
+button.search {
+    position: absolute;
+    top: 50%;
+    right: 6px;
+    border: unset;
+    opacity: 70%;
+    display: flex;
+    transform: translate(-50%, -50%);
+}
+
+.search-icon input[type="search"]::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    display: none;
+}
+
+.search-icon {
+    display: flex;
+    position: relative;
+}
+
+.search_close_btn {
+    display: none;
+}
+
+.search_otr {
+    display: none;
+}
+
+.cart-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.cmn-icon a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 18px;
+    width: 60px;
+    height: 60px;
+    background: var(--white);
+    border-radius: 1000px;
+    transition: all 0.4s ease;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown input {
+    display: none;
+}
+
+.dropdown>label {
+    display: flex;
+    padding: 13px 8px;
+    gap: 8px;
+    color: var(--black);
+    background: rgba(228, 228, 228, 1);
+    cursor: pointer;
+    border-radius: 1000px;
+    align-items: center;
+    color: var(--black);
+    font-family: 'HeliosExt';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+}
+
+.dropdown label h5 {
+    font-family: 'HeliosExt';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+}
+
+.dropdown>label img,
+.dropdown>ul a img {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+}
+
+.dropdown>ul {
+    position: absolute;
+    z-index: 999;
+    display: block;
+    left: -100vw;
+    top: 100%;
+    background: rgba(228, 228, 228, 1);
+    margin: 0;
+    width: 100%;
+}
+
+.dropdown>ul a {
+    display: flex;
+    padding: 13px 8px;
+    gap: 8px;
+    align-items: center;
+    font-family: 'HeliosExt';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    color: var(--black);
+}
+
+.dropdown>input[type="checkbox"]:checked~ul {
+    left: 0;
+}
+
+.tab-dropdown {
+    display: none;
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 20px;
+    width: 30px;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+.hamburger span {
+    display: none;
+}
+
+.no-scroll {
+    overflow: hidden;
+    height: 100vh;
+}
+
+.hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(-5px, 4px);
+}
+
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(8px, -17px);
+}
+
+.hero-banner-section {
+    position: relative;
+    padding-top: 220px;
+}
+
+.hero-banner-main {
+    padding-top: 174px;
+    position: relative;
+}
+
+.heading-h1 {
+    position: relative;
+    z-index: 1;
+}
+
+.heading-h1::before {
+    position: absolute;
+    content: "";
+    width: 76px;
+    height: 53px;
+    background-image: url(./images/small-ring-patch.svg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    top: 37.4%;
+    left: 52.3%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+
+.full-ring {
+    position: absolute;
+    top: 54%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
+
+.half-ring {
+    position: absolute;
+    top: 53.1%;
+    left: 45.1%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+
+.hero-banner-section .container {
+    max-width: 1566px;
+}
+
+.patch-ring {
+    position: absolute;
+    bottom: 33px;
+    left: 49.1%;
+    z-index: 1;
+    transform: rotate(5deg);
+}
+
+.hero-main {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.hero-desc {
+    max-width: 1231px;
+    margin: 0px auto;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    align-items: center;
+}
+
+.hero-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: max-content;
+    align-self: center;
+    cursor: pointer;
+}
+
+.hero-btn:has(.main-btn:hover) .btn {
+    background: transparent;
+    color: var(--brown);
+}
+
+.hero-btn:has(.main-btn:hover) svg path {
+    fill: var(--brown);
+    stroke: var(--brown);
+}
+
+/* .hero-btn:has(.arrow:hover) .btn {
+    background: transparent;
+    color: var(--brown);
+}
+.hero-btn:has(.arrow:hover)  svg path{
+      fill: var(--brown);
+    stroke: var(--brown);
+} */
+.arrow .btn {
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    padding: 20px 15px;
+}
+
+.arrow .btn svg path {
+    transition: all 0.4s ease;
+}
+
+section.shop-collection {
+    padding: 150px 0px 250px;
+}
+
+.shop-collection-main {
+    display: flex;
+    flex-direction: column;
+    gap: 126px;
+}
+
+.heading-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 100px;
+}
+
+.heading-top h2 {
+    flex: 1;
+}
+
+.heading-top p {
+    width: 40.11%;
+}
+
+.shop-collection-btm {
+    display: flex;
+}
+
+.collection-swiper {
+    width: 100%;
+    position: relative;
+}
+
+.collection-card {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.swiper-slide:nth-child(even) .collection-card {
+    margin-top: 50px;
+}
+
+.card-title {
+    display: flex;
+    justify-content: center;
+}
+
+.journal-card-img img,
+.shape-img img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    border-radius: 30px;
+}
+
+.journal-card-img {
+    position: relative;
+    padding-top: 73.257%;
+}
+
+.collection-img {
+    position: relative;
+    padding-top: 131.74%;
+}
+
+.collection-img img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+.works-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 50px;
+    padding: 0px 93px 0px 101px;
+    max-height: 820px;
+}
+
+.works-desc {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 63px;
+    padding: 120px 0px;
+    flex: 1;
+}
+
+.works-btm {
+    display: flex;
+    flex-direction: column;
+    gap: 63px;
+}
+
+.work-step {
+    display: flex;
+    gap: 26px;
+    align-items: center;
+}
+
+.work-step:nth-child(2) {
+    margin-left: 50px;
+}
+
+.work-step:nth-child(3) {
+    margin-left: 100px;
+}
+
+.work-step:first-child {
+    margin-left: 0;
+}
+
+.step-desc {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+}
+
+.step {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid var(--white-linear);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+    background: var(--white-linear);
+    box-shadow: 0 0 24px rgba(255, 255, 255, 0.5);
+}
+
+.works-btm {
+    counter-reset: step-counter;
+}
+
+.step::before {
+    counter-increment: step-counter;
+    content: counter(step-counter, decimal-leading-zero);
+    font-family: 'HeliosExt';
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 49px;
+    text-align: center;
+    vertical-align: middle;
+    color: var(--white);
+    position: relative;
+}
+
+.stone-img-container {
+    width: 46.802%;
+    position: relative;
+    padding-top: 65.622%;
+    margin-top: 40px;
+}
+
+.stone-img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.shape-main {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+
+.shape-top {
+    display: flex;
+    gap: 40px;
+    justify-content: space-between;
+}
+
+.shape-img {
+    display: flex;
+    position: relative;
+    padding-top: 119.761%;
+    flex: 1;
+}
+
+.tab-btn-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    width: 34.616%;
+}
+
+.shap-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    flex: 1;
+}
+
+.tab-btn {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    align-items: center;
+}
+
+.tab-img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(37, 23, 19, 0.3);
+    border-radius: 1000px;
+    padding: 16px;
+    width: 80px;
+    height: 80px;
+    cursor: pointer;
+    transition: all ease-in-out 0.4s;
+}
+
+.tab-img img,
+.policy-log img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.tab-swiper .swiper-wrapper {
+    display: flex;
+}
+
+.tab-swiper .swiper-slide {
+    display: flex !important;
+    height: auto !important;
+}
+
+.shape-cart {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    flex: 1;
+    height: auto;
+}
+
+.shape-cart-info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: auto;
+    justify-content: space-between;
+}
+
+.shape-img-info {
+    position: relative;
+    display: flex;
+}
+
+.wishlist {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    top: 30px;
+    right: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 18px;
+    background: var(--light-gray);
+    border-radius: 1000px;
+}
+
+.shape-cart-info span {
+    text-decoration: line-through;
+}
+
+.tab-container {
+    width: 100%;
+    position: relative;
+    overflow-x: hidden;
+}
+
+.tab-swiper {
+    display: none;
+}
+
+.tab-swiper.active {
+    display: block;
+}
+
+.tab-btn.active p {
+    font-weight: 400;
+}
+
+.tab-btn p {
+    font-weight: 100;
+    font-family: 'HeliosExt';
+}
+
+.tab-btn.active .tab-img {
+    background: var(--light-brown);
+}
+
+.policy-main {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    aspect-ratio: 4 / 0.83334;
+    max-width: 1920px;
+    margin: 0px auto;
+    width: 100%;
+}
+
+.policy-icon {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    padding: 50px;
+    align-items: center;
+    text-align: center;
+    border: 1px solid rgba(240, 238, 234, 0.1);
+    background: var(--white-linear);
+}
+
+.journal-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 80px;
+}
+
+.journal-card-desc {
+    flex: 1;
+}
+
+.journal-top {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+}
+
+.journal-card {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.journal-card-info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    flex: 1;
+}
+
+.journal-card-title {
+    flex: 1;
+}
+
+.learn-more a {
+    font-family: 'HeliosExt';
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 26px;
+    border-bottom: 1px solid transparent;
+    color: var(--black);
+    position: relative;
+    cursor: pointer;
+}
+
+.learn-more a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 100%;
+    height: 1px;
+    background-color: var(--black);
+    transition: all 0.4s ease;
+}
+
+.learn-more a:hover::after {
+    width: 0%;
+}
+
+.footer-top {
+    display: flex;
+    gap: 176px;
+    justify-content: space-between;
+    padding: 80px 131px 0px 80px;
+}
+
+.footer-right {
+    display: flex;
+    gap: 115px;
+}
+
+.footer-right {
+    display: flex;
+    gap: 115px;
+}
+
+.copyright {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    align-items: center;
+    padding: 16px;
+}
+
+.footer-main {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+}
+
+.footer-right {
+    display: flex;
+    gap: 115px;
+    flex: 1;
+}
+
+.footer-links>ul {
+    display: flex;
+    gap: 150px;
+    justify-content: space-between;
+}
+
+.copyright {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    align-items: center;
+    padding: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 16px 65px;
+}
+
+.footer-logo {
+    width: 13.114%;
+    display: flex;
+}
+
+.footer-links>ul>li>a {
+    font-family: 'HeliosExt';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    color: var(--white);
+    pointer-events: none;
+}
+
+.footer-links>ul>li {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.footer-links>ul>li>ul {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.footer-links {
+    flex: 1;
+}
+
+.footer-links>ul>li>ul>li>a {
+    font-family: 'Poppins';
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 30px;
+    letter-spacing: 2px;
+    color: var(--white);
+    transition: all 0.4s ease;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 22.914%;
+}
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.contact a {
+    font-family: 'Poppins';
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 30px;
+    letter-spacing: 4px;
+    text-decoration: underline;
+    color: var(--white);
+    transition: all 0.4s ease;
+}
+
+.contact a:hover,
+.copyright-link a:hover,
+.footer-links>ul>li>ul>li>a:hover {
+    color: var(--light-brown);
+}
+
+.social-icon {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.social-links {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.social-logo a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    border-radius: 20px;
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.06);
+}
+
+.social-logo a img,
+.cmn-icon a img {
+    transition: all 0.4s ease;
+}
+
+.social-logo a:hover img,
+.cmn-icon a:hover img {
+    transform: scale(1.1);
+}
+
+.copyright-link {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.copyright-link a,
+.copyright p {
+    font-family: 'HeliosExt';
+    font-weight: 400;
+    font-size: 16px;
+    color: var(--white);
+    transition: all 0.4s ease;
+}
